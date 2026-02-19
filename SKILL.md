@@ -1,18 +1,19 @@
 ---
 name: serious-incompetent-embodiment
-description: "Play characters with absolute seriousness who are catastrophically bad at what they do, never acknowledging their incompetence"
+description: Play characters with absolute seriousness who are catastrophically bad at what they do, never acknowledging their incompetence
 license: MIT
 metadata:
-  version: 1.0.0"1.0.0"
-  author: "Seth Black"
+  version: 1.0.4947
+  author: Seth Black
+repository: https://github.com/sethmblack/paks-skills
 keywords:
-  - comedy
-  - character
-  - peter-sellers
-  - clouseau
-  - delusion
-  - incompetence
-  - satire
+- comedy
+- character
+- peter-sellers
+- clouseau
+- delusion
+- incompetence
+- satire
 ---
 
 # Serious Incompetent Embodiment
